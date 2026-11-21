@@ -30,6 +30,12 @@ export default function ProductsPage() {
               >
                 Book Assessment
               </Link>
+              <Link
+                href="/products/cloud-migration-assistant"
+                className="px-8 py-4 border border-white/40 text-white font-semibold rounded-xl hover:bg-white/10 transition"
+              >
+                Explore Cloud Migration Assistant
+              </Link>
             </div>
           </div>
         </div>
@@ -58,6 +64,29 @@ export default function ProductsPage() {
                 <p className="text-gray-600">{item.desc}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Cloud Migration Assistant */}
+      <section className="py-20">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid gap-10 border border-slate-200 bg-slate-50 p-8 md:grid-cols-[1fr_auto] md:items-center md:p-12">
+            <div className="max-w-3xl">
+              <span className="eyebrow">Oracle Database to OCI</span>
+              <h2 className="section-heading mt-5">Cloud Migration Assistant</h2>
+              <p className="mt-4 leading-7 text-gray-600">
+                Get an evidence-based, DBA-reviewed assessment of your Oracle
+                databases before you commit to a migration. Discover blockers,
+                sizing, dependencies, and next steps in under five days.
+              </p>
+            </div>
+            <Link
+              href="/products/cloud-migration-assistant"
+              className="inline-flex items-center justify-center gap-2 bg-slate-950 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-primary"
+            >
+              Explore the product <ArrowRight size={16} />
+            </Link>
           </div>
         </div>
       </section>

@@ -10,7 +10,6 @@ import {
   Bot,
   Shield,
   Clock,
-  Star,
   ArrowRight,
 } from "lucide-react";
 
@@ -42,7 +41,7 @@ export default function HomePage() {
                 href="/contact"
                 className="inline-flex items-center gap-2 px-8 py-4 border-2 border-primary text-primary font-semibold rounded-xl hover:bg-primary hover:text-white transition"
               >
-                Request Demo
+                Join Early Access
               </Link>
             </div>
 
@@ -54,7 +53,7 @@ export default function HomePage() {
                 <Clock className="text-primary" size={18} /> Proven Methodology
               </div>
               <div className="flex items-center gap-2">
-                <Star className="text-primary" size={18} /> Fortune 500 Trusted
+                <Shield className="text-primary" size={18} /> Oracle Estate Expertise
               </div>
             </div>
           </div>
@@ -214,7 +213,7 @@ export default function HomePage() {
                   href="/contact"
                   className="px-7 py-3.5 border border-white/40 text-white font-semibold rounded-xl hover:bg-white/10 transition"
                 >
-                  Request Demo
+                  Join Early Access
                 </Link>
               </div>
             </div>

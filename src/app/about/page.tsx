@@ -39,7 +39,7 @@ export default function AboutPage() {
             {[
               { title: "Oracle Depth", desc: "Decades of collective Oracle experience across RAC, Data Guard, Exadata, and complex custom environments." },
               { title: "AI-Native Approach", desc: "Purpose-built AI agents that accelerate discovery, planning, and risk analysis." },
-              { title: "Enterprise Focus", desc: "We work exclusively with mid-market and Fortune 1000 organizations." },
+              { title: "Mission-Critical Focus", desc: "Built for organizations with complex databases, operational constraints, and measurable business risk." },
             ].map((item) => (
               <div key={item.title} className="bg-white p-8 rounded-2xl">
                 <h3 className="text-xl font-semibold mb-3">{item.title}</h3>

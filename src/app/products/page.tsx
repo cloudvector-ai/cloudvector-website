@@ -9,20 +9,20 @@ export default function ProductsPage() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="max-w-3xl">
             <span className="inline-block px-4 py-1.5 bg-white/20 rounded-full text-sm font-medium mb-6">
-              Flagship Product
+              Development Preview
             </span>
             <h1 className="text-4xl md:text-5xl font-extrabold mb-6">
               VectorMigrate™
             </h1>
             <p className="text-xl text-white/90 mb-10">
-              AI-powered Oracle migration assessment and planning platform that delivers enterprise-grade insights in days, not months.
+              AI-assisted Oracle migration assessment and planning technology currently in development.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link
                 href="/contact"
                 className="px-8 py-4 bg-white text-primary font-semibold rounded-xl hover:bg-light transition"
               >
-                Request a Demo
+                Join Early Access
               </Link>
               <Link
                 href="/contact#assessment"

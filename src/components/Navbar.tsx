@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 
@@ -14,8 +15,14 @@ export function Navbar() {
       </div>
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
         <Link href="/" className="flex items-center gap-2">
-          <span className="grid h-9 w-9 place-items-center rounded-full border border-slate-300 text-xs font-semibold tracking-tight text-primary">CV</span>
-          <span className="text-[17px] font-medium tracking-[-0.03em] text-slate-900">CloudVector<span className="ml-1 font-normal text-slate-500">AI</span></span>
+          <Image
+            src="/cloudvector-ai-logo-improved-transparent.png"
+            alt="CloudVector AI"
+            width={2461}
+            height={567}
+            priority
+            className="h-9 w-auto sm:h-10"
+          />
         </Link>
 
         <nav className="hidden items-center gap-8 text-[13px] font-medium text-slate-600 lg:flex">

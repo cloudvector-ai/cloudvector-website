@@ -1,14 +1,18 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
   return (
     <footer className="bg-slate-950 text-slate-300">
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
-          <div className="flex items-center gap-3">
-            <span className="grid h-10 w-10 place-items-center rounded-xl bg-secondary text-sm font-extrabold text-white">CV</span>
-            <span className="text-lg font-bold text-white">CloudVector AI</span>
-          </div>
+          <Image
+            src="/cloudvector-ai-logo-improved-transparent.png"
+            alt="CloudVector AI"
+            width={2461}
+            height={567}
+            className="h-12 w-auto rounded-md bg-white px-2 py-1"
+          />
           <p className="mt-5 max-w-xs text-sm leading-7 text-slate-400">
             AI-powered database modernization for Oracle estates moving to OCI and AWS.
           </p>

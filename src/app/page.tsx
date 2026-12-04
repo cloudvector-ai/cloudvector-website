@@ -3,6 +3,7 @@ import {
   ArrowRight,
   BarChart3,
   Bot,
+  Check,
   Database,
   TimerReset,
 } from "lucide-react";
@@ -11,38 +12,85 @@ export default function HomePage() {
   return (
     <main>
       <section className="relative overflow-hidden bg-white">
-        <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(#cbd5e1_0.7px,transparent_0.7px)] [background-size:22px_22px] opacity-40" />
-        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-white/10 via-white/75 to-white" />
-        <div className="relative mx-auto flex min-h-[660px] max-w-7xl items-center px-6 py-24 lg:px-8 lg:py-32">
-          <div className="max-w-6xl">
-            <div className="mb-8 inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-600">
-              <span className="h-px w-8 bg-slate-400" />
-              AI-powered Oracle modernization
+        <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,#cbd5e1_1px,transparent_0)] [background-size:24px_24px] opacity-35" />
+        <div aria-hidden="true" className="absolute right-0 top-0 h-[520px] w-[45%] bg-gradient-to-bl from-sky-100/70 to-transparent" />
+        <div className="relative mx-auto grid min-h-[680px] max-w-7xl items-center gap-14 px-6 py-20 lg:grid-cols-[1.08fr_0.92fr] lg:px-8 lg:py-24">
+          <div>
+            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-sky-200 bg-sky-50 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-primary">
+              <span className="h-2 w-2 rounded-full bg-secondary" />
+              VectorMigrate is in development
             </div>
-            <h1 className="text-6xl font-medium leading-[0.94] tracking-[-0.065em] text-slate-950 sm:text-7xl md:text-8xl xl:text-[112px]">
+            <h1 className="max-w-3xl text-5xl font-semibold leading-[0.98] tracking-[-0.055em] text-slate-950 sm:text-6xl lg:text-[72px]">
               Modernize Oracle.
-              <span className="mt-2 block text-slate-500">Move forward.</span>
+              <span className="mt-2 block text-primary">Move with confidence.</span>
             </h1>
-            <p className="mt-8 max-w-2xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
-              AI-powered discovery, planning, and migration execution for enterprises moving mission-critical databases to OCI or AWS.
+            <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600">
+              AI-assisted discovery and migration planning for organizations moving Oracle workloads to OCI or AWS.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <Link href="/contact#assessment" className="inline-flex items-center justify-center gap-2 bg-slate-950 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-primary">
-                Book an assessment <ArrowRight size={16} />
+              <Link href="/contact#assessment" className="inline-flex items-center justify-center gap-2 rounded-lg bg-slate-950 px-6 py-4 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-primary">
+                Join early access <ArrowRight size={16} />
               </Link>
-              <Link href="/services" className="inline-flex items-center justify-center border border-slate-300 px-6 py-3.5 text-sm font-medium text-slate-800 transition hover:border-slate-950">
-                Explore our approach <ArrowRight size={16} className="ml-2" />
+              <Link href="/services" className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-6 py-4 text-sm font-semibold text-slate-800 transition hover:border-slate-950">
+                Explore our approach
               </Link>
             </div>
-            <div className="mt-16 border-t border-slate-200 pt-5">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500">From legacy systems to cloud intelligence</p>
-              <div className="mt-4 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm font-medium text-slate-500 sm:gap-x-12">
-                <span className="text-base font-semibold text-slate-800">Oracle</span>
-                <span>Database discovery</span>
-                <span>Migration planning</span>
-                <span>OCI</span>
-                <span>AWS</span>
-                <span>VectorMigrate™</span>
+            <div className="mt-12 grid max-w-xl grid-cols-1 gap-3 text-sm text-slate-600 sm:grid-cols-3">
+              {["Oracle estate discovery", "OCI & AWS planning", "Evidence-based decisions"].map((item) => (
+                <div key={item} className="flex items-center gap-2">
+                  <Check size={15} className="text-secondary" />
+                  {item}
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="relative mx-auto w-full max-w-[520px]">
+            <div className="absolute -inset-5 rounded-[32px] bg-gradient-to-br from-sky-100 to-slate-100 blur-sm" />
+            <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_24px_80px_rgba(15,23,42,0.14)]">
+              <div className="flex items-center justify-between border-b border-slate-100 px-6 py-4">
+                <div className="flex items-center gap-2">
+                  <span className="h-2.5 w-2.5 rounded-full bg-sky-400" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-slate-200" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-slate-200" />
+                </div>
+                <span className="rounded-full bg-amber-50 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-amber-700">Development preview</span>
+              </div>
+              <div className="p-6">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">Migration assessment</p>
+                    <h2 className="mt-2 text-xl font-bold text-slate-950">Oracle estate overview</h2>
+                  </div>
+                  <div className="grid h-11 w-11 place-items-center rounded-xl bg-sky-50 text-primary"><Database size={21} /></div>
+                </div>
+                <div className="mt-6 grid grid-cols-3 gap-3">
+                  {[["12", "Databases"], ["248", "Dependencies"], ["8", "Blockers"]].map(([value, label]) => (
+                    <div key={label} className="rounded-xl border border-slate-100 bg-slate-50 p-4">
+                      <p className="text-2xl font-bold text-slate-950">{value}</p>
+                      <p className="mt-1 text-[11px] text-slate-500">{label}</p>
+                    </div>
+                  ))}
+                </div>
+                <div className="mt-5 rounded-xl border border-slate-100 p-4">
+                  <div className="flex items-center justify-between text-xs">
+                    <span className="font-semibold text-slate-700">Assessment readiness</span>
+                    <span className="font-bold text-primary">68%</span>
+                  </div>
+                  <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-100">
+                    <div className="h-full w-[68%] rounded-full bg-gradient-to-r from-secondary to-accent" />
+                  </div>
+                  <div className="mt-5 space-y-3">
+                    {["Discovery complete", "Dependencies mapped", "Target sizing in progress"].map((item, index) => (
+                      <div key={item} className="flex items-center gap-3 text-xs text-slate-600">
+                        <span className={`grid h-5 w-5 place-items-center rounded-full ${index < 2 ? "bg-emerald-50 text-emerald-600" : "bg-sky-50 text-primary"}`}>
+                          {index < 2 ? <Check size={12} /> : <TimerReset size={12} />}
+                        </span>
+                        {item}
+                      </div>
+                    ))}
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -92,7 +140,7 @@ export default function HomePage() {
             {[
               ["01", "Oracle discovery", "Create a complete inventory of schemas, workloads, dependencies, and migration constraints."],
               ["02", "Migration planning", "Build a sequenced, validated roadmap aligned with risk, downtime, and business priorities."],
-              ["03", "OCI & AWS execution", "Modernize safely across the right target cloud with proven migration patterns."],
+              ["03", "OCI & AWS execution", "Plan the right target cloud using workload, cost, risk, and operational requirements."],
               ["04", "Architecture modernization", "Improve resilience, scale, performance, and operational efficiency."],
               ["05", "AI migration agents", "Automate analysis and repeatable work to accelerate delivery and reduce manual effort."],
               ["06", "Assessment reporting", "Give technology and executive teams clear findings, forecasts, and next actions."],
@@ -115,13 +163,13 @@ export default function HomePage() {
               <div className="mb-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-sky-300">
                 <Bot size={16} /> VectorMigrate™
               </div>
-              <h2 className="text-3xl font-extrabold tracking-tight md:text-5xl">Enterprise insight in days, not months.</h2>
+              <h2 className="text-3xl font-extrabold tracking-tight md:text-5xl">A clearer view of your migration.</h2>
               <p className="mt-5 max-w-xl text-lg leading-8 text-blue-100">
-                Discover, score, forecast, and plan Oracle migrations through one AI-powered platform.
+                Explore a development preview of discovery, scoring, forecasting, and planning for Oracle migrations.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <Link href="/products" className="rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-primary transition hover:-translate-y-0.5">Explore the platform</Link>
-                <Link href="/contact" className="rounded-xl border border-white/25 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-white/10">Request a demo</Link>
+                <Link href="/products" className="rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-primary transition hover:-translate-y-0.5">Explore VectorMigrate</Link>
+                <Link href="/contact" className="rounded-xl border border-white/25 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-white/10">Join early access</Link>
               </div>
             </div>
           </div>
